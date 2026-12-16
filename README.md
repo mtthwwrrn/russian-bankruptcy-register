@@ -9,7 +9,7 @@
 
 ## Русский
 
-Это самостоятельный снимок выгрузки записей о должниках из Единого федерального реестра сведений о банкротстве (ЕФРСБ). Данные **не ограничены компаниями из RFSD** и не содержат скоринговой разметки. Одна строка соответствует одной сгруппированной записи по исходному ИНН. Наличие записи **не означает**, что суд признал юрлицо банкротом.
+Это самостоятельный снимок выгрузки записей о должниках из Единого федерального реестра сведений о банкротстве (ЕФРСБ). Одна строка соответствует одной сгруппированной записи по исходному ИНН. Наличие записи **не означает**, что суд признал юрлицо банкротом.
 
 **Покрытие.** У 185 351 строки определён год дела, у 14 255 он отсутствует. По полю обновления статуса наблюдаемый диапазон — 29.07.2002–12.11.2026. Это не период сбора, не диапазон дат судебных решений и не подтверждение полноты реестра между двумя датами. В выгрузке присутствуют 89 непустых региональных меток и 12 категорий должников, значения не нормализованы. [Число записей по годам](coverage_by_case_year.csv) · [пропуски и контрольные суммы](profile.json).
 
@@ -21,7 +21,7 @@
 
 ## English
 
-This is a standalone snapshot of debtor records from the Unified Federal Register of Bankruptcy Information (EFRSB / Fedresurs), published as an unofficial book-keeper dataset. It is **not restricted to RFSD entities** and is not a labeled scoring dataset. Each row represents a record grouped by the original tax ID (INN). A registry entry **does not establish that a court declared the entity bankrupt**.
+This is a standalone snapshot of debtor records from the Unified Federal Register of Bankruptcy Information (EFRSB / Fedresurs), published as an unofficial book-keeper dataset. Each row represents a record grouped by the original tax ID (INN). A registry entry **does not establish that a court declared the entity bankrupt**.
 
 **Coverage.** A case year is present in 185,351 rows and missing in 14,255. Observed status-update dates span July 29, 2002 to November 12, 2026. These endpoints are not collection dates or court decision dates and do not imply continuous coverage. There are 89 non-empty source region labels and 12 debtor categories; neither was harmonized. See [annual counts](coverage_by_case_year.csv) and [missingness and checksums](profile.json).
 
